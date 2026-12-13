@@ -19,3 +19,13 @@ My areas of interest include exploratory data analysis, data visualization, busi
 ## Additional learning
 
 I also maintain a [GCI World coursework repository](https://github.com/AK3897/GCI-World), where I keep course notebooks and practice exercises separate from my portfolio projects.
+
+## Independent projects in development
+
+I am working towards a broader portfolio using openly available datasets. These practice projects are not yet presented as completed work.
+
+| Project | Skills | Status |
+| :--- | :--- | :--- |
+| [Digital Store Sales and Customer Analysis](Independent-Projects/SQL-Digital-Store/README.md) | SQL, SQLite, sales KPIs | Queries and reference results prepared; personal rerun pending |
+| [Saudi Arabia Economic Indicators Dashboard](Independent-Projects/Saudi-Economic-Dashboard/README.md) | Power Query, DAX, Power BI | Data connection and dashboard plan prepared; report pending |
+| [Retail Demand Forecasting](Independent-Projects/Retail-Demand-Forecasting/README.md) | Python, time series, model evaluation | Forecasting script prepared; data run and interpretation pending |
