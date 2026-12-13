@@ -7,6 +7,7 @@ I am a Software Engineering graduate building my skills in data analytics, busin
 | Project | Focus | Tools |
 | :--- | :--- | :--- |
 | [Customer Churn Analysis and Retention Strategy](GCI-World/Customer-Churn-Analysis/README.md) | Predictive modelling, customer risk ranking and business recommendations | Python, pandas, scikit-learn |
+| [Credit Default Prediction](GCI-World/Credit-Default-Prediction/README.md) | Feature engineering, model comparison and ensemble learning | Python, CatBoost, XGBoost, LightGBM |
 | [Deloitte Australia Data Analytics](Forage/Deloitte%20Australia/README.md) | Business data visualization and pay equality analysis | Tableau, Excel |
 
 ## About this portfolio
