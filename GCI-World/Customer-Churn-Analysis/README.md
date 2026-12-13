@@ -29,6 +29,8 @@ For the business proposal, I considered Saudi Arabia as a hypothetical operating
 
 ## Model evaluation
 
+![Customer churn ranking results](results.svg)
+
 | Metric | Logistic regression | Gradient boosting |
 | :--- | ---: | ---: |
 | ROC-AUC | 0.625 | 0.685 |
