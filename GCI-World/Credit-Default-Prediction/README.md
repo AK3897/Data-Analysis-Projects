@@ -17,6 +17,8 @@ I compared logistic regression, decision trees, random forests and gradient boos
 
 ## Selected validation results
 
+![Cross-validation model comparison](results.svg)
+
 | Experiment | Mean cross-validation ROC-AUC |
 | :--- | ---: |
 | Logistic regression (numeric baseline) | 0.73036 |
