@@ -1,0 +1,26 @@
+// Create these separately in Power BI. Apply a single Indicator filter to each card.
+Latest Year =
+IF (
+    HASONEVALUE ( Indicators[Indicator] ),
+    MAXX ( FILTER ( Indicators, NOT ISBLANK ( Indicators[Value] ) ), Indicators[Year] )
+)
+
+Latest Value =
+VAR Y = [Latest Year]
+RETURN
+    IF ( NOT ISBLANK ( Y ),
+        CALCULATE ( MAX ( Indicators[Value] ), Indicators[Year] = Y )
+    )
+
+Prior Year Value =
+VAR Y = [Latest Year]
+RETURN
+    IF ( NOT ISBLANK ( Y ),
+        CALCULATE ( MAX ( Indicators[Value] ),
+            REMOVEFILTERS ( Indicators[Year] ), Indicators[Year] = Y - 1 )
+    )
+
+Change (percentage points) =
+IF ( NOT ISBLANK ( [Latest Value] ) && NOT ISBLANK ( [Prior Year Value] ),
+    [Latest Value] - [Prior Year Value]
+)
